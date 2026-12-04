@@ -33,7 +33,7 @@ Currently i can build Desktop apps (.net), Web apps (react/.net Core) and more. 
 
 ### 🧐 More About Me:
 
-- 🔭 &nbsp; I’m currently working on **nothing right now**
+- 🔭 &nbsp; I’m currently working on **[this project](https://github.com/netinova/EquipmentRentalManagement)**
 - 🤝 &nbsp; I’m looking to collaborate on 
 - 🌱 &nbsp; I’m currently learning ai; 
 - 👨🏻‍💻 &nbsp; Most of my projects are available on [Github](https://github.com/netinovem?tab=repositories)
